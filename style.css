@@ -49,6 +49,11 @@ a{color:var(--teal)} a:hover{color:var(--teal-dk)}
 .sections a{color:var(--ink);text-decoration:none;padding-bottom:3px;border-bottom:2px solid transparent}
 .sections a[aria-current="page"]{border-bottom-color:var(--teal);color:var(--teal)}
 .made-by{font-family:"Courier Prime","Courier New",Courier,monospace}
+.made-by-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.made-by-row .made-by{margin:0}
+.tip-button{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);color:var(--ink);font-family:var(--sans);font-weight:600;font-size:14px;text-decoration:none;white-space:nowrap}
+.tip-button:hover{background:var(--ink);color:var(--paper)}
+.tip-dot{width:10px;height:10px;border-radius:50%;background:#c0332a;flex:none}
 
 /* today */
 .front{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);grid-template-areas:"top aside" "rest aside";grid-template-rows:auto 1fr;gap:18px 36px}

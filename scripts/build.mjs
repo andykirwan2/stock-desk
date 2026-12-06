@@ -62,7 +62,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
   <main>${body}</main>
   <footer class="foot">
     <p>A learning project, not financial advice. Prices are the latest closes when the paper went out and may be delayed. Nothing here is a recommendation to buy or sell anything.</p>
-    <p class="made-by">an <a href="https://www.andykirwan.com/apps">ak.</a> app</p>
+    <div class="made-by-row"><p class="made-by">an <a href="https://www.andykirwan.com/apps">ak.</a> app</p><a class="tip-button" href="https://buy.stripe.com/aFa9AU4QP5GX2mFeZH6EU00" target="_blank" rel="noopener"><span aria-hidden="true" class="tip-dot"></span>Buy Andy a coffee</a></div>
   </footer>
 </div>
 <script src="/quiz.js" defer></script>
