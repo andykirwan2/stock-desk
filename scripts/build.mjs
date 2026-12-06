@@ -53,6 +53,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
     <a href="/" class="mast-title"><span class="h1">The Stock Desk</span></a>
     <span class="mast-tag">LEARNING TO INVEST · NOT ADVICE</span>
   </header>
+  <p class="stopped" role="note"><strong>This paper has stopped.</strong> The Stock Desk ran from 2 November to 27 November 2026 and is no longer updated. The lessons, jargon buster and back issues stay here to read.</p>
   <nav class="sections" aria-label="Sections">
     <a href="/"${view === 'today' ? ' aria-current="page"' : ''}>Today</a>
     <a href="/lessons/"${view === 'lessons' ? ' aria-current="page"' : ''}>Lessons</a>
